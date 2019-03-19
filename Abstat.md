@@ -1,4 +1,4 @@
-## INI Edit Manager _(Progetto ingegneria del software)_
+### INI Edit Manager _(Progetto ingegneria del software)_
 
 _Cos'è?_
 Una applicazione desktop munita di interfaccia grafica che si pone come obbiettivo la avanzata gestione delle modifiche a file .INI, ancora molto usati da applicazioni come videogiochi per persistenza delle impostazioni di configurazione.
@@ -13,5 +13,8 @@ Il software dovrà inoltre offrire tutta una serie di altre funzionalià di como
 * Strumento di confronto sia specifico per INI che non (diff).
 * Possibilità di commento degli _edits_ e persistenza.
 
-Si sarebbe pensato di utilizzare un linguaggio a programmazione ad oggetti come C# o JavaScript (o meglio TypeScrip), ma una più approfondita analisi sarebbe necessaria per decidere tra essi.
-Per la persistenza su userebbero sia file di testo per gli _edits_ e backup, che un database per i dati 
+_Cosa porta di nuovo?_
+Il programma mira a portare una visone orizzontale delle modifiche ai file, invece di una visone temporale di una sequenza di cambiamenti. Confrontata con un sistema di versioning come git, l'applicazione permette molti più facilmente di annullare cambiamenti non recenti, ma soprattutto permette di modificare l'ordine di applicazione (e quindi soluzione di conflitti) in ogni momento. 
+
+_User base_
+L'idea del programma nasce da una esigenza presente nelle comunità di modifica di videogiochi (modding), attiva e presente su molte piattaforme web. Questo, oltre a garantire un effettivo utilizzo del prodotto finale, permetterebbe anche il testing di beta software direttamente da parte di end user interessati, e raccolta di feedback durante lo sviluppo.
