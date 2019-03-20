@@ -2,7 +2,7 @@
 
 _Cos'è?_
 
-Una applicazione desktop munita di interfaccia grafica che si pone come obbiettivo la avanzata gestione delle modifiche a file .INI, ancora molto usati da applicazioni come videogiochi per persistenza delle impostazioni di configurazione.
+Una applicazione desktop munita di interfaccia grafica che si pone come obbiettivo la gestione avanzata delle modifiche a file .INI, ancora molto usati da applicazioni come videogiochi per persistenza delle impostazioni di configurazione.
 
 _Come funziona?_
 
